@@ -10,7 +10,7 @@
 (() => {
   'use strict';
 
-  const REPO = 'javierigc07-debug/radiodoof';
+  const REPO = 'Doof-Org/radiodoof';
   const URL_DIRECCION = `https://api.github.com/repos/${REPO}/contents/tunel.json?ref=tunel`;
   const PATRON_TUNEL = /^https:\/\/([a-z0-9-]+\.trycloudflare\.com|35-229-76-8\.sslip\.io)$/;  // el servidor de Google Cloud desde el 21 nov 2026
   const SERVIDOR = 'https://35-229-76-8.sslip.io';
